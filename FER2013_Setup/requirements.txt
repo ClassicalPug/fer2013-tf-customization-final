@@ -1,0 +1,10 @@
+tensorflow>=2.13,<2.16
+tensorflow-addons==0.23.0
+numpy<2
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
+tensorboard
+pytest
