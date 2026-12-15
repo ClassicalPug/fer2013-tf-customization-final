@@ -59,14 +59,16 @@ All corrected runs are complete. See [the final report](report.md) for the analy
 | Without | 61.29% | 94.53% | 0.5724 | 1.4686 | 305,646 |
 | With | 61.04% | 95.94% | 0.5765 | 1.4120 | 308,578 |
 
-The best model by final validation top-1 accuracy is CustomNet. Its [SavedModel](results/corrected/custom_export/) was independently evaluated in Kaggle and reproduced its test scores. All nine pytest cases passed in Kaggle (TensorFlow 2.21.0, Python 3.13). The local pinned environment and GitHub Actions still need verification.
+The best model by final validation top-1 accuracy is CustomNet. Its [SavedModel](results/corrected/custom_export/) was independently evaluated in Kaggle and reproduced its test scores. All nine unit tests passed in Kaggle, and the GitHub Actions unit testing workflow completed successfully. The local environment was not separately tested.
 
 Artifacts: [main results](results/corrected/model_results.csv), [activation results](results/corrected/activation_results.csv), [loss results](results/corrected/loss_results.csv), [layer results](results/corrected/layer_results.csv), [CustomNet confusion matrix](results/corrected/custom_confusion.csv), [training histories, weights and exports](results/corrected/). Earlier notebooks and artifacts are retained as historical work, not corrected results. See `results/previous/` for their metrics.
 
 ## Submission
 
-- Grading commit: 5fe87b8070d63e9bdd6151e06e481c8de9b9a17d
-- Submission tag: v1.0-submission
+- Completed project commit: 5fe87b8070d63e9bdd6151e06e481c8de9b9a17d
+- Submission release: v1.0-submission
+- Submission release commit: cbf6adb28ced6677e54f5e831a76a928334fab1a
+- GitHub Actions: Passed
 
 
 AI assistance: ChatGPT helped generate and revise Python implementations, tests, experiment commands, recovery steps, and documentation. Experiments were executed in Colab and Kaggle; the reported results come from saved experiment files.
