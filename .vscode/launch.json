@@ -1,0 +1,77 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Train baseline",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.train",
+      "args": [
+        "--data",
+        "data",
+        "--model",
+        "baseline"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train augmented",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.train",
+      "args": [
+        "--data",
+        "data",
+        "--model",
+        "augmented"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train transfer",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.train",
+      "args": [
+        "--data",
+        "data",
+        "--model",
+        "transfer"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train custom",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.train",
+      "args": [
+        "--data",
+        "data",
+        "--model",
+        "custom"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Evaluate",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.evaluate",
+      "args": [
+        "--data",
+        "data",
+        "--model",
+        "${input:modelPath}"
+      ],
+      "console": "integratedTerminal"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "modelPath",
+      "type": "promptString",
+      "description": "Export directory"
+    }
+  ]
+}

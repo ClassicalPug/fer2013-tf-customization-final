@@ -1,0 +1,3 @@
+# Run on Kaggle
+
+The experiments are already complete. To reproduce them, attach the FER-2013 dataset and the project ZIP as private inputs. Kaggle may automatically extract the ZIP. Copy the project folder to `/kaggle/working/fer2013-project` (or extract the ZIP there if needed), then change to that directory. Use Kaggle's installed TensorFlow, enable a GPU, and enable internet for ImageNet weights if not cached. Run the commands in README, replacing `data` with `/kaggle/input/datasets/msambare/fer2013` or the actual dataset path. Download a backup after each run. To avoid overwriting submitted results, add `--output results/reproduction` to training and ablation commands.

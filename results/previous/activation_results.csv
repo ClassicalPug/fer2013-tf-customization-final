@@ -1,0 +1,4 @@
+activation,loss,macro_f1,top1_accuracy,top5_accuracy
+ReLU,1.8104,0.4928,0.5222,0.9699
+Swish,2.6681,0.5159,0.5351,0.9632
+HardSwish,2.5247,0.5002,0.5213,0.9573

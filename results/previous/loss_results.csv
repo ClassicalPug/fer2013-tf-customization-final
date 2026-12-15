@@ -1,0 +1,4 @@
+loss_function,loss,macro_f1,top1_accuracy,top5_accuracy
+Cross Entropy,2.6879,0.5153,0.5278,0.9603
+Label Smoothing,1.6235,0.5075,0.5287,0.922
+Focal Loss,0.3571,0.5038,0.5229,0.965
