@@ -65,8 +65,8 @@ Artifacts: [main results](results/corrected/model_results.csv), [activation resu
 
 ## Submission
 
-Instructor GitHub username(s): **fill in before submission** and grant repository access if private.
+- Grading commit: 5fe87b8070d63e9bdd6151e06e481c8de9b9a17d
+- Submission tag: v1.0-submission
 
-Grading commit: **fill in the tested code commit hash** after uploading. Commit the README update and tag the submission snapshot `v1.0-submission`; a commit cannot contain its own hash. The tag identifies the final snapshot.
 
 AI assistance: ChatGPT helped generate and revise Python implementations, tests, experiment commands, recovery steps, and documentation. Experiments were executed in Colab and Kaggle; the reported results come from saved experiment files.
